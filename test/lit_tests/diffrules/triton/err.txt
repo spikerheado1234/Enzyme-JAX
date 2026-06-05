@@ -1,0 +1,1585 @@
+[32mINFO: [0mOptions provided by the client:
+  Inherited 'common' options: --isatty=0 --terminal_columns=80
+[32mINFO: [0mReading rc options for 'run' from /mnt/spikerheado1234/Enzyme-JAX/.bazelrc:
+  Inherited 'common' options: --noenable_bzlmod --noincompatible_enable_cc_toolchain_resolution --announce_rc --repo_env=USE_PYWRAP_RULES=True --copt=-DGRPC_BAZEL_BUILD --host_copt=-DGRPC_BAZEL_BUILD --action_env=GRPC_BAZEL_RUNTIME=1 --repo_env=PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=upb --action_env=PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=upb --experimental_repo_remote_exec --cxxopt=-Wno-deprecated-declarations --host_cxxopt=-Wno-deprecated-declarations --cxxopt=-Wno-sign-compare --host_cxxopt=-Wno-sign-compare --cxxopt=-Wno-array-bounds --host_cxxopt=-Wno-array-bounds --cxxopt=-Wno-comment --host_cxxopt=-Wno-comment --cxxopt=-Wno-invalid-constexpr --host_cxxopt=-Wno-invalid-constexpr --cxxopt=-Wno-mismatched-new-delete --host_cxxopt=-Wno-mismatched-new-delete --cxxopt=-Wno-unused-but-set-parameter --host_cxxopt=-Wno-unused-but-set-parameter --cxxopt=-Wno-unused-but-set-variable --host_cxxopt=-Wno-unused-but-set-variable --cxxopt=-Wno-misleading-indentation --host_cxxopt=-Wno-misleading-indentation --cxxopt=-Wno-return-type --host_cxxopt=-Wno-return-type --cxxopt=-Wno-unused-function --host_cxxopt=-Wno-unused-function --cxxopt=-Wno-parentheses --host_cxxopt=-Wno-parentheses --cxxopt=-Wno-unused-local-typedefs --host_cxxopt=-Wno-unused-local-typedefs --cxxopt=-Wno-reorder --host_cxxopt=-Wno-reorder --cxxopt=-Wno-missing-braces --host_cxxopt=-Wno-missing-braces --cxxopt=-Wno-range-loop-construct --host_cxxopt=-Wno-range-loop-construct --cxxopt=-std=c++17 --host_cxxopt=-std=c++17 --color=yes --define=grpc_no_ares=true --define=tsl_link_protobuf=true --define open_source_build=true --define framework_shared_object=true --define tsl_protobuf_header_only=true --define=allow_oversize_protos=true
+[32mINFO: [0mReading rc options for 'run' from /mnt/spikerheado1234/Enzyme-JAX/.bazelrc:
+  Inherited 'build' options: --@rules_python//python/config_settings:precompile=force_disabled -c dbg
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[33mDEBUG: [0mRule 'jax' indicated that a canonical reproducible form can be obtained by modifying arguments integrity = "sha256-9nsuuCtc/FObJweOmTqCSBsVZCgmPFpRDrAjvOmHk2c="
+[33mDEBUG: [0mRepository jax instantiated at:
+  /mnt/spikerheado1234/Enzyme-JAX/WORKSPACE:126:14: in <toplevel>
+  /mnt/spikerheado1234/Enzyme-JAX/third_party/jax/workspace.bzl:31:17: in repo
+Repository rule http_archive defined at:
+  /mnt/spikerheado1234/.cache/bazel/_bazel_spikerheado1234/ad964ea2af0a14f3447d477d86572a35/external/bazel_tools/tools/build_defs/repo/http.bzl:400:31: in <toplevel>
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[33mDEBUG: [0mRule 'rules_ml_toolchain' indicated that a canonical reproducible form can be obtained by modifying arguments integrity = "sha256-Pgra93QXyK+K0bw+j0IrI6CbI9Xq2v2cOG74ZiL5NE8="
+[33mDEBUG: [0mRepository rules_ml_toolchain instantiated at:
+  /mnt/spikerheado1234/Enzyme-JAX/WORKSPACE:140:23: in <toplevel>
+  /mnt/spikerheado1234/Enzyme-JAX/third_party/ml_toolchain/workspace.bzl:18:17: in repo
+Repository rule http_archive defined at:
+  /mnt/spikerheado1234/.cache/bazel/_bazel_spikerheado1234/ad964ea2af0a14f3447d477d86572a35/external/bazel_tools/tools/build_defs/repo/http.bzl:400:31: in <toplevel>
+[33mDEBUG: [0m/mnt/spikerheado1234/.cache/bazel/_bazel_spikerheado1234/ad964ea2af0a14f3447d477d86572a35/external/xla/third_party/py/python_repo.bzl:84:14: !!!Using pywrap rules instead of directly creating .so objects!!!
+[33mDEBUG: [0m/mnt/spikerheado1234/.cache/bazel/_bazel_spikerheado1234/ad964ea2af0a14f3447d477d86572a35/external/xla/third_party/py/python_repo.bzl:89:10: 
+=============================
+Hermetic Python configuration:
+Version: "3.12"
+Kind: ""
+Interpreter: "default" (provided by rules_python)
+Requirements_lock label: "@//builddeps:requirements_lock_3_12.txt"
+=====================================
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mComputing main repo mapping:[0m 
+[32mLoading:[0m 
+[32mLoading:[0m 1 packages loaded
+[32mAnalyzing:[0m target //:enzymexlamlir-opt (2 packages loaded, 0 targets configured)
+[32mAnalyzing:[0m target //:enzymexlamlir-opt (2 packages loaded, 0 targets configured)
+
+[32mAnalyzing:[0m target //:enzymexlamlir-opt (140 packages loaded, 12776 targets configured)
+
+[33mDEBUG: [0mRule 'cuda_tile' indicated that a canonical reproducible form can be obtained by modifying arguments integrity = "sha256-KdO8g4Lg3tIdxI53eAuoRoH5Sc9yuwlD2ABBKJhX2Y8="
+[33mDEBUG: [0mRepository cuda_tile instantiated at:
+  /mnt/spikerheado1234/Enzyme-JAX/WORKSPACE:316:20: in <toplevel>
+  /mnt/spikerheado1234/Enzyme-JAX/third_party/cuda_tile/workspace.bzl:16:17: in repo
+Repository rule http_archive defined at:
+  /mnt/spikerheado1234/.cache/bazel/_bazel_spikerheado1234/ad964ea2af0a14f3447d477d86572a35/external/bazel_tools/tools/build_defs/repo/http.bzl:400:31: in <toplevel>
+[32mINFO: [0mAnalyzed target //:enzymexlamlir-opt (149 packages loaded, 14199 targets configured).
+[32m[3 / 1,069][0m [Prepa] Symlinking virtual headers for X86CodeGen
+[32m[982 / 6,643][0m Compiling llvm/lib/Support/ARMAttributeParser.cpp [for tool]; 0s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[1,215 / 6,643][0m Compiling llvm/lib/Support/ARMAttributeParser.cpp [for tool]; 1s processwrapper-sandbox ... (191 actions, 189 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Support/APFixedPoint.cpp [for tool]:
+external/llvm-project/llvm/lib/Support/APFixedPoint.cpp: In static member function 'static llvm::FixedPointSemantics llvm::FixedPointSemantics::getFromOpaqueInt(uint32_t)':
+external/llvm-project/llvm/lib/Support/APFixedPoint.cpp:38:14: warning: 'void* memcpy(void*, const void*, size_t)' copying an object of non-trivial type 'class llvm::FixedPointSemantics' from an array of 'uint32_t' {aka 'unsigned int'} [-Wclass-memaccess]
+   38 |   std::memcpy(&F, &I, sizeof(F));
+      |   ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+In file included from external/llvm-project/llvm/lib/Support/APFixedPoint.cpp:14:
+external/llvm-project/llvm/include/llvm/ADT/APFixedPoint.h:35:7: note: 'class llvm::FixedPointSemantics' declared here
+   35 | class FixedPointSemantics {
+      |       ^~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling llvm/lib/Support/KnownFPClass.cpp [for tool]:
+In file included from external/llvm-project/llvm/include/llvm/ADT/STLForwardCompat.h:22,
+                 from external/llvm-project/llvm/include/llvm/ADT/BitmaskEnum.h:15,
+                 from external/llvm-project/llvm/include/llvm/ADT/FloatingPointMode.h:18,
+                 from external/llvm-project/llvm/include/llvm/Support/KnownFPClass.h:17,
+                 from external/llvm-project/llvm/lib/Support/KnownFPClass.cpp:14:
+In function 'constexpr std::__optional_eq_t<_Tp, _Up> std::operator==(const optional<_Tp>&, const _Up&) [with _Tp = bool; _Up = bool]',
+    inlined from 'static llvm::KnownFPClass llvm::KnownFPClass::minMaxLike(const llvm::KnownFPClass&, const llvm::KnownFPClass&, MinMaxKind, llvm::DenormalMode)' at external/llvm-project/llvm/lib/Support/KnownFPClass.cpp:175:58:
+/usr/include/c++/13/optional:1366:30: warning: '*(unsigned char*)((char*)&KnownRHS + offsetof(llvm::KnownFPClass, llvm::KnownFPClass::SignBit.std::optional<bool>::<unnamed>.std::_Optional_base<bool, true, true>::<unnamed>))' may be used uninitialized [-Wmaybe-uninitialized]
+ 1366 |     { return __lhs && *__lhs == __rhs; }
+      |                       ~~~~~~~^~~~~~~~
+external/llvm-project/llvm/lib/Support/KnownFPClass.cpp: In static member function 'static llvm::KnownFPClass llvm::KnownFPClass::minMaxLike(const llvm::KnownFPClass&, const llvm::KnownFPClass&, MinMaxKind, llvm::DenormalMode)':
+external/llvm-project/llvm/lib/Support/KnownFPClass.cpp:99:16: note: '*(unsigned char*)((char*)&KnownRHS + offsetof(llvm::KnownFPClass, llvm::KnownFPClass::SignBit.std::optional<bool>::<unnamed>.std::_Optional_base<bool, true, true>::<unnamed>))' was declared here
+   99 |   KnownFPClass KnownRHS = RHS_;
+      |                ^~~~~~~~
+[32m[1,505 / 6,643][0m Compiling llvm/lib/Support/APInt.cpp [for tool]; 3s processwrapper-sandbox ... (186 actions, 185 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Support/APFixedPoint.cpp:
+external/llvm-project/llvm/lib/Support/APFixedPoint.cpp: In static member function 'static llvm::FixedPointSemantics llvm::FixedPointSemantics::getFromOpaqueInt(uint32_t)':
+external/llvm-project/llvm/lib/Support/APFixedPoint.cpp:38:14: warning: 'void* memcpy(void*, const void*, size_t)' copying an object of non-trivial type 'class llvm::FixedPointSemantics' from an array of 'uint32_t' {aka 'unsigned int'} [-Wclass-memaccess]
+   38 |   std::memcpy(&F, &I, sizeof(F));
+      |   ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+In file included from external/llvm-project/llvm/lib/Support/APFixedPoint.cpp:14:
+external/llvm-project/llvm/include/llvm/ADT/APFixedPoint.h:35:7: note: 'class llvm::FixedPointSemantics' declared here
+   35 | class FixedPointSemantics {
+      |       ^~~~~~~~~~~~~~~~~~~
+[32m[1,817 / 6,643][0m Compiling llvm/lib/Support/BalancedPartitioning.cpp [for tool]; 4s processwrapper-sandbox ... (190 actions, 189 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Support/Mustache.cpp [for tool]:
+In file included from /usr/include/c++/13/string:51,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/streambuf:43,
+                 from /usr/include/c++/13/bits/streambuf_iterator.h:35,
+                 from /usr/include/c++/13/iterator:66,
+                 from external/llvm-project/llvm/include/llvm/ADT/ADL.h:13,
+                 from external/llvm-project/llvm/include/llvm/ADT/SmallVector.h:17,
+                 from external/llvm-project/llvm/include/llvm/ADT/Twine.h:12,
+                 from external/llvm-project/llvm/include/llvm/Support/Error.h:17,
+                 from external/llvm-project/llvm/include/llvm/Support/Mustache.h:72,
+                 from external/llvm-project/llvm/lib/Support/Mustache.cpp:8:
+In static member function 'static _Up* std::__copy_move<_IsMove, true, std::random_access_iterator_tag>::__copy_m(_Tp*, _Tp*, _Up*) [with _Tp = llvm::mustache::Token; _Up = llvm::mustache::Token; bool _IsMove = true]',
+    inlined from '_OI std::__copy_move_a2(_II, _II, _OI) [with bool _IsMove = true; _II = llvm::mustache::Token*; _OI = llvm::mustache::Token*]' at /usr/include/c++/13/bits/stl_algobase.h:506:30,
+    inlined from '_OI std::__copy_move_a1(_II, _II, _OI) [with bool _IsMove = true; _II = llvm::mustache::Token*; _OI = llvm::mustache::Token*]' at /usr/include/c++/13/bits/stl_algobase.h:533:42,
+    inlined from '_OI std::__copy_move_a(_II, _II, _OI) [with bool _IsMove = true; _II = llvm::mustache::Token*; _OI = llvm::mustache::Token*]' at /usr/include/c++/13/bits/stl_algobase.h:540:31,
+    inlined from '_OI std::move(_II, _II, _OI) [with _II = llvm::mustache::Token*; _OI = llvm::mustache::Token*]' at /usr/include/c++/13/bits/stl_algobase.h:665:38,
+    inlined from 'llvm::SmallVectorImpl<T>& llvm::SmallVectorImpl<T>::operator=(llvm::SmallVectorImpl<T>&&) [with T = llvm::mustache::Token]' at external/llvm-project/llvm/include/llvm/ADT/SmallVector.h:1079:25,
+    inlined from 'llvm::SmallVector<T, N>& llvm::SmallVector<T, N>::operator=(llvm::SmallVector<T, N>&&) [with T = llvm::mustache::Token; unsigned int N = 1]' at external/llvm-project/llvm/include/llvm/ADT/SmallVector.h:1267:36,
+    inlined from 'llvm::mustache::ASTNode* llvm::mustache::Parser::parse()' at external/llvm-project/llvm/lib/Support/Mustache.cpp:616:37:
+/usr/include/c++/13/bits/stl_algobase.h:437:30: warning: 'void* __builtin_memmove(void*, const void*, long unsigned int)' reading between 65 and 274877906880 bytes from a region of size 64 [-Wstringop-overread]
+  437 |             __builtin_memmove(__result, __first, sizeof(_Tp) * _Num);
+      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/Support/Mustache.cpp: In member function 'llvm::mustache::ASTNode* llvm::mustache::Parser::parse()':
+external/llvm-project/llvm/lib/Support/Mustache.cpp:616:20: note: at offset 16 into source object '<anonymous>' of size 80
+  616 |   Tokens = tokenize(TemplateStr, Ctx);
+      |            ~~~~~~~~^~~~~~~~~~~~~~~~~~
+In static member function 'static _Up* std::__copy_move<_IsMove, true, std::random_access_iterator_tag>::__copy_m(_Tp*, _Tp*, _Up*) [with _Tp = llvm::mustache::Token; _Up = llvm::mustache::Token; bool _IsMove = true]',
+    inlined from '_OI std::__copy_move_a2(_II, _II, _OI) [with bool _IsMove = true; _II = llvm::mustache::Token*; _OI = llvm::mustache::Token*]' at /usr/include/c++/13/bits/stl_algobase.h:506:30,
+    inlined from '_OI std::__copy_move_a1(_II, _II, _OI) [with bool _IsMove = true; _II = llvm::mustache::Token*; _OI = llvm::mustache::Token*]' at /usr/include/c++/13/bits/stl_algobase.h:533:42,
+    inlined from '_OI std::__copy_move_a(_II, _II, _OI) [with bool _IsMove = true; _II = llvm::mustache::Token*; _OI = llvm::mustache::Token*]' at /usr/include/c++/13/bits/stl_algobase.h:540:31,
+    inlined from '_OI std::move(_II, _II, _OI) [with _II = llvm::mustache::Token*; _OI = llvm::mustache::Token*]' at /usr/include/c++/13/bits/stl_algobase.h:665:38,
+    inlined from 'llvm::SmallVectorImpl<T>& llvm::SmallVectorImpl<T>::operator=(llvm::SmallVectorImpl<T>&&) [with T = llvm::mustache::Token]' at external/llvm-project/llvm/include/llvm/ADT/SmallVector.h:1102:14,
+    inlined from 'llvm::SmallVector<T, N>& llvm::SmallVector<T, N>::operator=(llvm::SmallVector<T, N>&&) [with T = llvm::mustache::Token; unsigned int N = 1]' at external/llvm-project/llvm/include/llvm/ADT/SmallVector.h:1267:36,
+    inlined from 'llvm::mustache::ASTNode* llvm::mustache::Parser::parse()' at external/llvm-project/llvm/lib/Support/Mustache.cpp:616:37:
+/usr/include/c++/13/bits/stl_algobase.h:437:30: warning: 'void* __builtin_memmove(void*, const void*, long unsigned int)' reading between 65 and 274877906816 bytes from a region of size 64 [-Wstringop-overread]
+  437 |             __builtin_memmove(__result, __first, sizeof(_Tp) * _Num);
+      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/Support/Mustache.cpp: In member function 'llvm::mustache::ASTNode* llvm::mustache::Parser::parse()':
+external/llvm-project/llvm/lib/Support/Mustache.cpp:616:20: note: at offset 16 into source object '<anonymous>' of size 80
+  616 |   Tokens = tokenize(TemplateStr, Ctx);
+      |            ~~~~~~~~^~~~~~~~~~~~~~~~~~
+[32m[1,851 / 6,643][0m Compiling mlir/lib/Support/Timing.cpp [for tool]; 5s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Support/VirtualOutputBackends.cpp [for tool]:
+external/llvm-project/llvm/lib/Support/VirtualOutputBackends.cpp: In member function 'virtual llvm::Error {anonymous}::OnDiskOutputFile::keep()':
+external/llvm-project/llvm/lib/Support/VirtualOutputBackends.cpp:503:7: warning: 'Owned' may be used uninitialized [-Wmaybe-uninitialized]
+  503 |       if (Owned) {
+      |       ^~
+external/llvm-project/llvm/lib/Support/VirtualOutputBackends.cpp:495:12: note: 'Owned' was declared here
+  495 |       bool Owned;
+      |            ^~~~~
+[32m[1,944 / 6,643][0m Compiling tools/enzyme-tblgen/enzyme-tblgen.cpp [for tool]; 6s processwrapper-sandbox ... (192 actions, 186 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Support/APFloat.cpp [for tool]:
+external/llvm-project/llvm/lib/Support/APFloat.cpp: In member function 'llvm::Expected<llvm::APFloatBase::opStatus> llvm::detail::IEEEFloat::convertFromDecimalString(llvm::StringRef, llvm::detail::roundingMode)':
+external/llvm-project/llvm/lib/Support/APFloat.cpp:3030:36: warning: 'D.llvm::decimalInfo::firstSigDigit' may be used uninitialized [-Wmaybe-uninitialized]
+ 3030 |   if (D.firstSigDigit == str.end() || decDigitValue(*D.firstSigDigit) >= 10U) {
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/Support/APFloat.cpp:2998:15: note: 'D.llvm::decimalInfo::firstSigDigit' was declared here
+ 2998 |   decimalInfo D;
+      |               ^
+external/llvm-project/llvm/lib/Support/APFloat.cpp:3068:58: warning: 'D.llvm::decimalInfo::lastSigDigit' may be used uninitialized [-Wmaybe-uninitialized]
+ 3068 |     partCount = static_cast<unsigned int>(D.lastSigDigit - D.firstSigDigit) + 1;
+      |                                           ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/Support/APFloat.cpp:2998:15: note: 'D.llvm::decimalInfo::lastSigDigit' was declared here
+ 2998 |   decimalInfo D;
+      |               ^
+[32mINFO: [0mFrom Compiling llvm/lib/Support/YAMLParser.cpp [for tool]:
+In member function 'void llvm::yaml::Scanner::setError(const llvm::Twine&, llvm::StringRef::iterator)',
+    inlined from 'bool llvm::yaml::Scanner::findBlockScalarIndent(unsigned int&, unsigned int, unsigned int&, bool&)' at external/llvm-project/llvm/lib/Support/YAMLParser.cpp:1656:17:
+external/llvm-project/llvm/lib/Support/YAMLParser.cpp:266:5: warning: 'LongestAllSpaceLine' may be used uninitialized [-Wmaybe-uninitialized]
+  266 |     if (Position >= End)
+      |     ^~
+external/llvm-project/llvm/lib/Support/YAMLParser.cpp: In member function 'bool llvm::yaml::Scanner::findBlockScalarIndent(unsigned int&, unsigned int, unsigned int&, bool&)':
+external/llvm-project/llvm/lib/Support/YAMLParser.cpp:1643:23: note: 'LongestAllSpaceLine' was declared here
+ 1643 |   StringRef::iterator LongestAllSpaceLine;
+      |                       ^~~~~~~~~~~~~~~~~~~
+[32m[2,003 / 6,643][0m Compiling tools/enzyme-tblgen/enzyme-tblgen.cpp [for tool]; 7s processwrapper-sandbox ... (139 actions running)
+[32mINFO: [0mFrom Compiling llvm/lib/Support/VirtualFileSystem.cpp [for tool]:
+external/llvm-project/llvm/lib/Support/VirtualFileSystem.cpp: In member function 'std::unique_ptr<llvm::vfs::RedirectingFileSystem::Entry> llvm::vfs::RedirectingFileSystemParser::parseEntry(llvm::yaml::Node*, llvm::vfs::RedirectingFileSystem*, bool)':
+external/llvm-project/llvm/lib/Support/VirtualFileSystem.cpp:1988:14: warning: 'Kind' may be used uninitialized [-Wmaybe-uninitialized]
+ 1988 |     if (Kind == RedirectingFileSystem::EK_DirectoryRemap &&
+      |         ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/Support/VirtualFileSystem.cpp:1874:38: note: 'Kind' was declared here
+ 1874 |     RedirectingFileSystem::EntryKind Kind;
+      |                                      ^~~~
+[32m[2,042 / 6,643][0m Compiling tools/enzyme-tblgen/enzyme-tblgen.cpp [for tool]; 8s processwrapper-sandbox ... (100 actions running)
+[32mINFO: [0mFrom Compiling tools/enzyme-tblgen/enzyme-tblgen.cpp [for tool]:
+In file included from external/llvm-project/llvm/include/llvm/ADT/SmallString.h:18,
+                 from external/llvm-project/llvm/include/llvm/ADT/StringExtras.h:19,
+                 from external/enzyme/tools/enzyme-tblgen/enzyme-tblgen.cpp:15:
+In constructor 'constexpr llvm::StringRef::StringRef(const char*)',
+    inlined from 'void emitDiffUse(const llvm::RecordKeeper&, llvm::raw_ostream&, ActionType)' at external/enzyme/tools/enzyme-tblgen/enzyme-tblgen.cpp:2891:63:
+external/llvm-project/llvm/include/llvm/ADT/StringRef.h:94:67: warning: 'patternNames' may be used uninitialized [-Wmaybe-uninitialized]
+   94 |       : StringRef(Str ? std::string_view(Str) : std::string_view()) {}
+      |                                                                   ^
+external/enzyme/tools/enzyme-tblgen/enzyme-tblgen.cpp: In function 'void emitDiffUse(const llvm::RecordKeeper&, llvm::raw_ostream&, ActionType)':
+external/enzyme/tools/enzyme-tblgen/enzyme-tblgen.cpp:2869:15: note: 'patternNames' was declared here
+ 2869 |   const char *patternNames;
+      |               ^~~~~~~~~~~~
+[32m[2,055 / 6,643][0m Compiling llvm/lib/TableGen/Record.cpp [for tool]; 8s processwrapper-sandbox ... (87 actions running)
+[32m[2,122 / 6,643][0m Compiling xla/tsl/platform/threadpool.cc; 7s processwrapper-sandbox ... (117 actions running)
+[32m[2,167 / 6,643][0m Compiling xla/tsl/platform/threadpool.cc; 8s processwrapper-sandbox ... (72 actions running)
+[32mINFO: [0mFrom Compiling xla/tuple_tree.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/tuple_tree.h:34,
+                 from external/xla/xla/tuple_tree.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/shape_layout.cc:
+In file included from external/xla/xla/shape_layout.h:22,
+                 from external/xla/xla/shape_layout.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/shape_partition.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/shape_partition.h:24,
+                 from external/xla/xla/shape_partition.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,184 / 6,643][0m Compiling xla/tsl/distributed_runtime/coordination/coordination_service.cc; 9s processwrapper-sandbox ... (55 actions running)
+[32mINFO: [0mFrom Compiling xla/service/computation_layout.cc:
+In file included from external/xla/xla/shape_layout.h:22,
+                 from external/xla/xla/service/computation_layout.h:25,
+                 from external/xla/xla/service/computation_layout.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/xla_computation.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_computation.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/index_util.cc:
+In file included from external/xla/xla/layout_util.h:29,
+                 from external/xla/xla/index_util.h:29,
+                 from external/xla/xla/index_util.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/shape_pool.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/shape_pool.h:25,
+                 from external/xla/xla/shape_pool.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,196 / 6,643][0m Compiling xla/tsl/distributed_runtime/coordination/coordination_service.cc; 10s processwrapper-sandbox ... (191 actions, 189 running)
+[32mINFO: [0mFrom Compiling xla/literal_pool.cc:
+In file included from external/xla/xla/layout_util.h:29,
+                 from external/xla/xla/index_util.h:29,
+                 from external/xla/xla/literal.h:46,
+                 from external/xla/xla/literal_pool.h:26,
+                 from external/xla/xla/literal_pool.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/layout.cc:
+In file included from external/xla/xla/layout.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/sharding_builder.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/sharding_builder.h:22,
+                 from external/xla/xla/hlo/builder/sharding_builder.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/layout_util.cc:
+In file included from external/xla/xla/layout_util.h:29,
+                 from external/xla/xla/layout_util.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/shape.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/shape.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,209 / 6,643][0m Compiling xla/tsl/distributed_runtime/coordination/coordination_service.cc; 12s processwrapper-sandbox ... (191 actions, 190 running)
+[32mINFO: [0mFrom Compiling xla/service/sharding_config.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/sharding_config.h:23,
+                 from external/xla/xla/service/sharding_config.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/shape_util.cc:
+In file included from external/xla/xla/shape_util.h:39,
+                 from external/xla/xla/shape_util.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,271 / 6,643][0m Compiling xla/debug_options_flags.cc; 13s processwrapper-sandbox ... (130 actions running)
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_original_value.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_original_value.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/ir/dfs_hlo_visitor.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/dfs_hlo_visitor.cc:19:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/ir/dynamic_parameter_binding.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_computation.h:46,
+                 from external/xla/xla/hlo/ir/dynamic_parameter_binding.h:28,
+                 from external/xla/xla/hlo/ir/dynamic_parameter_binding.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling llvm/lib/TargetParser/Host.cpp [for tool]:
+external/llvm-project/llvm/lib/TargetParser/Host.cpp: In function 'llvm::StringRef getHostCPUNameForARMFromComponents(llvm::StringRef, llvm::StringRef, llvm::StringRef, llvm::ArrayRef<llvm::StringRef>, llvm::function_ref<unsigned int()>)':
+external/llvm-project/llvm/lib/TargetParser/Host.cpp:338:14: warning: 'PartAsInt' may be used uninitialized [-Wmaybe-uninitialized]
+  338 |     unsigned Exynos = (Variant << 12) | PartAsInt;
+      |              ^~~~~~
+external/llvm-project/llvm/lib/TargetParser/Host.cpp:335:14: note: 'PartAsInt' was declared here
+  335 |     unsigned PartAsInt;
+      |              ^~~~~~~~~
+In function 'void getAvailableFeatures(unsigned int, unsigned int, unsigned int, unsigned int*)',
+    inlined from 'llvm::StringRef llvm::sys::getHostCPUName()' at external/llvm-project/llvm/lib/TargetParser/Host.cpp:1505:23:
+external/llvm-project/llvm/lib/TargetParser/Host.cpp:1480:48: warning: 'MaxExtLevel' may be used uninitialized [-Wmaybe-uninitialized]
+ 1480 |   bool HasExtLeaf1 = MaxExtLevel >= 0x80000001 &&
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+ 1481 |                      !getX86CpuIDAndInfo(0x80000001, &EAX, &EBX, &ECX, &EDX);
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/TargetParser/Host.cpp: In function 'llvm::StringRef llvm::sys::getHostCPUName()':
+external/llvm-project/llvm/lib/TargetParser/Host.cpp:1477:12: note: 'MaxExtLevel' was declared here
+ 1477 |   unsigned MaxExtLevel;
+      |            ^~~~~~~~~~~
+external/llvm-project/llvm/lib/TargetParser/Host.cpp: In function 'llvm::StringMap<bool, llvm::MallocAllocator> llvm::sys::getHostCPUFeatures()':
+external/llvm-project/llvm/lib/TargetParser/Host.cpp:2062:48: warning: 'MaxExtLevel' may be used uninitialized [-Wmaybe-uninitialized]
+ 2062 |   bool HasExtLeaf1 = MaxExtLevel >= 0x80000001 &&
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+ 2063 |                      !getX86CpuIDAndInfo(0x80000001, &EAX, &EBX, &ECX, &EDX);
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/TargetParser/Host.cpp:2059:12: note: 'MaxExtLevel' was declared here
+ 2059 |   unsigned MaxExtLevel;
+      |            ^~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/lib/arithmetic.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/builder/lib/arithmetic.h:23,
+                 from external/xla/xla/hlo/builder/lib/arithmetic.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,340 / 6,643][0m Compiling xla/hlo/ir/hlo_sharding.cc; 13s processwrapper-sandbox ... (62 actions, 61 running)
+[32mINFO: [0mFrom Compiling xla/hlo/builder/lib/constants.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/builder/lib/constants.h:22,
+                 from external/xla/xla/hlo/builder/lib/constants.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/lib/loops.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/builder/lib/loops.h:26,
+                 from external/xla/xla/hlo/builder/lib/loops.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/service/hlo_module_config.cc:
+In file included from external/xla/xla/shape_layout.h:22,
+                 from external/xla/xla/service/computation_layout.h:25,
+                 from external/xla/xla/service/hlo_module_config.h:33,
+                 from external/xla/xla/service/hlo_module_config.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_sharding.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/hlo/ir/hlo_sharding.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/lib/slicing.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/builder/lib/slicing.h:20,
+                 from external/xla/xla/hlo/builder/lib/slicing.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/lib/approx_topk.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/builder/lib/approx_topk.h:22,
+                 from external/xla/xla/hlo/builder/lib/approx_topk.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/literal_util.cc:
+In file included from external/xla/xla/literal_util.h:42,
+                 from external/xla/xla/literal_util.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/service/shape_inference.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/service/shape_inference.h:29,
+                 from external/xla/xla/service/shape_inference.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/translate/mhlo_to_hlo/layout_util.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/layout_util.h:26,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/layout_util.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,362 / 6,643][0m Compiling xla/hlo/ir/hlo_original_value_util.cc; 14s processwrapper-sandbox ... (41 actions running)
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_sharding_metadata.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_sharding_metadata.h:31,
+                 from external/xla/xla/hlo/ir/hlo_sharding_metadata.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/lib/math.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/builder/lib/math.h:21,
+                 from external/xla/xla/hlo/builder/lib/math.cc:17:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_original_value_util.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_original_value_util.h:24,
+                 from external/xla/xla/hlo/ir/hlo_original_value_util.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/lib/matrix.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/builder/lib/matrix.h:28,
+                 from external/xla/xla/hlo/builder/lib/matrix.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,377 / 6,643][0m Compiling xla/literal.cc; 15s processwrapper-sandbox ... (26 actions running)
+[32mINFO: [0mFrom Compiling xla/service/collective_permute_cycle.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_computation.h:46,
+                 from external/xla/xla/hlo/parser/hlo_parser.h:25,
+                 from external/xla/xla/service/source_target_pairs.h:32,
+                 from external/xla/xla/service/collective_permute_cycle.h:22,
+                 from external/xla/xla/service/collective_permute_cycle.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_input_output_alias_config.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_input_output_alias_config.h:32,
+                 from external/xla/xla/hlo/ir/hlo_input_output_alias_config.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/service/collective_ops_utils.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/service/collective_ops_utils.h:35,
+                 from external/xla/xla/service/collective_ops_utils.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,388 / 6,643][0m Compiling xla/literal.cc; 17s processwrapper-sandbox ... (15 actions running)
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_schedule.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_computation.h:46,
+                 from external/xla/xla/hlo/ir/hlo_schedule.h:33,
+                 from external/xla/xla/hlo/ir/hlo_schedule.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,392 / 6,643][0m Compiling xla/literal.cc; 18s processwrapper-sandbox ... (11 actions running)
+[32mINFO: [0mFrom Compiling xla/literal.cc:
+In file included from external/xla/xla/layout_util.h:29,
+                 from external/xla/xla/index_util.h:29,
+                 from external/xla/xla/literal.h:46,
+                 from external/xla/xla/literal.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/builder/xla_builder.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/builder/xla_builder.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[2,671 / 6,643][0m Compiling xla/hlo/ir/hlo_computation.cc; 19s processwrapper-sandbox ... (192 actions, 190 running)
+[32m[3,423 / 6,643][0m Compiling xla/hlo/ir/hlo_computation.cc; 21s processwrapper-sandbox ... (182 actions, 181 running)
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_instructions.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_casting_utils.h:29,
+                 from external/xla/xla/hlo/ir/hlo_instructions.h:38,
+                 from external/xla/xla/hlo/ir/hlo_instructions.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_computation.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_computation.h:46,
+                 from external/xla/xla/hlo/ir/hlo_computation.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[3,433 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 22s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[3,452 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 23s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[3,505 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 24s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[3,557 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 25s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[3,585 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 26s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling llvm/lib/IR/DebugProgramInstruction.cpp [for tool]:
+In file included from external/llvm-project/llvm/include/llvm/IR/GlobalObject.h:18,
+                 from external/llvm-project/llvm/include/llvm/IR/Function.h:30,
+                 from external/llvm-project/llvm/include/llvm/IR/InstrTypes.h:28,
+                 from external/llvm-project/llvm/include/llvm/IR/ConstantRange.h:35,
+                 from external/llvm-project/llvm/include/llvm/IR/Constants.h:29,
+                 from external/llvm-project/llvm/include/llvm/IR/DebugInfoMetadata.h:23,
+                 from external/llvm-project/llvm/include/llvm/IR/DIBuilder.h:24,
+                 from external/llvm-project/llvm/lib/IR/DebugProgramInstruction.cpp:10:
+In member function 'llvm::Type* llvm::GlobalValue::getValueType() const',
+    inlined from 'llvm::FunctionType* llvm::Function::getFunctionType() const' at external/llvm-project/llvm/include/llvm/IR/Function.h:212:30,
+    inlined from 'llvm::DbgVariableIntrinsic* llvm::DbgVariableRecord::createDebugIntrinsic(llvm::Module*, llvm::Instruction*) const' at external/llvm-project/llvm/lib/IR/DebugProgramInstruction.cpp:471:37:
+external/llvm-project/llvm/include/llvm/IR/GlobalValue.h:298:39: warning: 'IntrinsicFn' may be used uninitialized [-Wmaybe-uninitialized]
+  298 |   Type *getValueType() const { return ValueType; }
+      |                                       ^~~~~~~~~
+external/llvm-project/llvm/lib/IR/DebugProgramInstruction.cpp: In member function 'llvm::DbgVariableIntrinsic* llvm::DbgVariableRecord::createDebugIntrinsic(llvm::Module*, llvm::Instruction*) const':
+external/llvm-project/llvm/lib/IR/DebugProgramInstruction.cpp:430:13: note: 'IntrinsicFn' was declared here
+  430 |   Function *IntrinsicFn;
+      |             ^~~~~~~~~~~
+[32m[3,615 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 27s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling mlir/lib/Tools/PDLL/CodeGen/MLIRGen.cpp [for tool]:
+In member function 'mlir::Value {anonymous}::CodeGen::genExprImpl(const mlir::pdll::ast::MemberAccessExpr*)',
+    inlined from '{anonymous}::CodeGen::genSingleExpr(const mlir::pdll::ast::Expr*)::<lambda(auto:47)> [with auto:47 = const mlir::pdll::ast::MemberAccessExpr*]' at external/llvm-project/mlir/lib/Tools/PDLL/CodeGen/MLIRGen.cpp:389:59,
+    inlined from 'llvm::TypeSwitch<T, ResultT>& llvm::TypeSwitch<T, ResultT>::Case(CallableT&&) [with CaseT = const mlir::pdll::ast::MemberAccessExpr; CallableT = {anonymous}::CodeGen::genSingleExpr(const mlir::pdll::ast::Expr*)::<lambda(auto:47)>&; T = const mlir::pdll::ast::Expr*; ResultT = mlir::Value]' at external/llvm-project/llvm/include/llvm/ADT/TypeSwitch.h:104:28,
+    inlined from 'DerivedT& llvm::detail::TypeSwitchBase<DerivedT, T>::Case(CallableT&&) [with CaseT = const mlir::pdll::ast::MemberAccessExpr; CaseT2 = const mlir::pdll::ast::OperationExpr; CaseTs = {const mlir::pdll::ast::RangeExpr, const mlir::pdll::ast::TypeExpr}; CallableT = {anonymous}::CodeGen::genSingleExpr(const mlir::pdll::ast::Expr*)::<lambda(auto:47)>&; DerivedT = llvm::TypeSwitch<const mlir::pdll::ast::Expr*, mlir::Value>; T = const mlir::pdll::ast::Expr*]' at external/llvm-project/llvm/include/llvm/ADT/TypeSwitch.h:48:40,
+    inlined from 'DerivedT& llvm::detail::TypeSwitchBase<DerivedT, T>::Case(CallableT&&) [with CaseT = const mlir::pdll::ast::AttributeExpr; CaseT2 = const mlir::pdll::ast::MemberAccessExpr; CaseTs = {const mlir::pdll::ast::OperationExpr, const mlir::pdll::ast::RangeExpr, const mlir::pdll::ast::TypeExpr}; CallableT = {anonymous}::CodeGen::genSingleExpr(const mlir::pdll::ast::Expr*)::<lambda(auto:47)>; DerivedT = llvm::TypeSwitch<const mlir::pdll::ast::Expr*, mlir::Value>; T = const mlir::pdll::ast::Expr*]' at external/llvm-project/llvm/include/llvm/ADT/TypeSwitch.h:49:42,
+    inlined from 'mlir::Value {anonymous}::CodeGen::genSingleExpr(const mlir::pdll::ast::Expr*)' at external/llvm-project/mlir/lib/Tools/PDLL/CodeGen/MLIRGen.cpp:388:33:
+external/llvm-project/mlir/lib/Tools/PDLL/CodeGen/MLIRGen.cpp:458:52: warning: 'resultIndex' may be used uninitialized [-Wmaybe-uninitialized]
+  458 |       IntegerAttr index = builder.getI32IntegerAttr(resultIndex);
+      |                           ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+external/llvm-project/mlir/lib/Tools/PDLL/CodeGen/MLIRGen.cpp: In member function 'mlir::Value {anonymous}::CodeGen::genSingleExpr(const mlir::pdll::ast::Expr*)':
+external/llvm-project/mlir/lib/Tools/PDLL/CodeGen/MLIRGen.cpp:456:16: note: 'resultIndex' was declared here
+  456 |       unsigned resultIndex;
+      |                ^~~~~~~~~~~
+[32mINFO: [0mFrom Compiling mlir/lib/IR/Builders.cpp [for tool]:
+In file included from /usr/include/c++/13/bits/stl_uninitialized.h:63,
+                 from /usr/include/c++/13/memory:69,
+                 from external/llvm-project/llvm/include/llvm/Support/Casting.h:20,
+                 from external/llvm-project/mlir/include/mlir/Support/LLVM.h:23,
+                 from external/llvm-project/mlir/include/mlir/IR/MLIRContext.h:12,
+                 from external/llvm-project/mlir/include/mlir/IR/DialectRegistry.h:16,
+                 from external/llvm-project/mlir/include/mlir/IR/Dialect.h:16,
+                 from external/llvm-project/mlir/include/mlir/IR/OpDefinition.h:22,
+                 from external/llvm-project/mlir/include/mlir/IR/Builders.h:12,
+                 from external/llvm-project/mlir/lib/IR/Builders.cpp:9:
+In static member function 'static _Up* std::__copy_move<_IsMove, true, std::random_access_iterator_tag>::__copy_m(_Tp*, _Tp*, _Up*) [with _Tp = mlir::Operation*; _Up = mlir::Operation*; bool _IsMove = true]',
+    inlined from '_OI std::__copy_move_a2(_II, _II, _OI) [with bool _IsMove = true; _II = mlir::Operation**; _OI = mlir::Operation**]' at /usr/include/c++/13/bits/stl_algobase.h:506:30,
+    inlined from '_OI std::__copy_move_a1(_II, _II, _OI) [with bool _IsMove = true; _II = mlir::Operation**; _OI = mlir::Operation**]' at /usr/include/c++/13/bits/stl_algobase.h:533:42,
+    inlined from '_OI std::__copy_move_a(_II, _II, _OI) [with bool _IsMove = true; _II = mlir::Operation**; _OI = mlir::Operation**]' at /usr/include/c++/13/bits/stl_algobase.h:540:31,
+    inlined from '_OI std::move(_II, _II, _OI) [with _II = mlir::Operation**; _OI = mlir::Operation**]' at /usr/include/c++/13/bits/stl_algobase.h:665:38,
+    inlined from 'llvm::SmallVectorImpl<T>& llvm::SmallVectorImpl<T>::operator=(llvm::SmallVectorImpl<T>&&) [with T = mlir::Operation*]' at external/llvm-project/llvm/include/llvm/ADT/SmallVector.h:1079:25,
+    inlined from 'llvm::LogicalResult mlir::OpBuilder::tryFold(mlir::Operation*, llvm::SmallVectorImpl<mlir::Value>&, llvm::SmallVectorImpl<mlir::Operation*>*)' at external/llvm-project/mlir/lib/IR/Builders.cpp:551:58:
+/usr/include/c++/13/bits/stl_algobase.h:437:30: warning: 'void* __builtin_memmove(void*, const void*, long unsigned int)' reading between 9 and 34359738360 bytes from a region of size 8 [-Wstringop-overread]
+  437 |             __builtin_memmove(__result, __first, sizeof(_Tp) * _Num);
+      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/mlir/lib/IR/Builders.cpp: In member function 'llvm::LogicalResult mlir::OpBuilder::tryFold(mlir::Operation*, llvm::SmallVectorImpl<mlir::Value>&, llvm::SmallVectorImpl<mlir::Operation*>*)':
+external/llvm-project/mlir/lib/IR/Builders.cpp:512:31: note: at offset 16 into source object 'generatedConstants' of size 24
+  512 |   SmallVector<Operation *, 1> generatedConstants;
+      |                               ^~~~~~~~~~~~~~~~~~
+In static member function 'static _Up* std::__copy_move<_IsMove, true, std::random_access_iterator_tag>::__copy_m(_Tp*, _Tp*, _Up*) [with _Tp = mlir::Operation*; _Up = mlir::Operation*; bool _IsMove = true]',
+    inlined from '_OI std::__copy_move_a2(_II, _II, _OI) [with bool _IsMove = true; _II = mlir::Operation**; _OI = mlir::Operation**]' at /usr/include/c++/13/bits/stl_algobase.h:506:30,
+    inlined from '_OI std::__copy_move_a1(_II, _II, _OI) [with bool _IsMove = true; _II = mlir::Operation**; _OI = mlir::Operation**]' at /usr/include/c++/13/bits/stl_algobase.h:533:42,
+    inlined from '_OI std::__copy_move_a(_II, _II, _OI) [with bool _IsMove = true; _II = mlir::Operation**; _OI = mlir::Operation**]' at /usr/include/c++/13/bits/stl_algobase.h:540:31,
+    inlined from '_OI std::move(_II, _II, _OI) [with _II = mlir::Operation**; _OI = mlir::Operation**]' at /usr/include/c++/13/bits/stl_algobase.h:665:38,
+    inlined from 'llvm::SmallVectorImpl<T>& llvm::SmallVectorImpl<T>::operator=(llvm::SmallVectorImpl<T>&&) [with T = mlir::Operation*]' at external/llvm-project/llvm/include/llvm/ADT/SmallVector.h:1102:14,
+    inlined from 'llvm::LogicalResult mlir::OpBuilder::tryFold(mlir::Operation*, llvm::SmallVectorImpl<mlir::Value>&, llvm::SmallVectorImpl<mlir::Operation*>*)' at external/llvm-project/mlir/lib/IR/Builders.cpp:551:58:
+/usr/include/c++/13/bits/stl_algobase.h:437:30: warning: 'void* __builtin_memmove(void*, const void*, long unsigned int)' reading between 9 and 34359738352 bytes from a region of size 8 [-Wstringop-overread]
+  437 |             __builtin_memmove(__result, __first, sizeof(_Tp) * _Num);
+      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/mlir/lib/IR/Builders.cpp: In member function 'llvm::LogicalResult mlir::OpBuilder::tryFold(mlir::Operation*, llvm::SmallVectorImpl<mlir::Value>&, llvm::SmallVectorImpl<mlir::Operation*>*)':
+external/llvm-project/mlir/lib/IR/Builders.cpp:512:31: note: at offset 16 into source object 'generatedConstants' of size 24
+  512 |   SmallVector<Operation *, 1> generatedConstants;
+      |                               ^~~~~~~~~~~~~~~~~~
+[32m[3,645 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 28s processwrapper-sandbox ... (193 actions, 190 running)
+[32mINFO: [0mFrom Compiling mlir/lib/IR/Diagnostics.cpp [for tool]:
+external/llvm-project/mlir/lib/IR/Diagnostics.cpp: In member function 'llvm::MutableArrayRef<mlir::detail::ExpectedDiag> mlir::detail::SourceMgrDiagnosticVerifierHandlerImpl::computeExpectedDiags(llvm::raw_ostream&, llvm::SourceMgr&, const llvm::MemoryBuffer*)':
+external/llvm-project/mlir/lib/IR/Diagnostics.cpp:791:28: warning: 'offset' may be used uninitialized [-Wmaybe-uninitialized]
+  791 |           record.lineNo += offset;
+      |                            ^~~~~~
+external/llvm-project/mlir/lib/IR/Diagnostics.cpp:787:13: note: 'offset' was declared here
+  787 |         int offset;
+      |             ^~~~~~
+[32m[3,691 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 29s processwrapper-sandbox ... (193 actions, 190 running)
+[32mINFO: [0mFrom Compiling llvm/lib/IR/LegacyPassManager.cpp [for tool]:
+In member function 'bool {anonymous}::MPPassManager::runOnModule(llvm::Module&)',
+    inlined from 'bool llvm::legacy::PassManagerImpl::run(llvm::Module&)' at external/llvm-project/llvm/lib/IR/LegacyPassManager.cpp:531:55:
+external/llvm-project/llvm/lib/IR/LegacyPassManager.cpp:1523:9: warning: 'InstrCount' may be used uninitialized [-Wmaybe-uninitialized]
+ 1523 |         if (ModuleCount != InstrCount) {
+      |         ^~
+external/llvm-project/llvm/lib/IR/LegacyPassManager.cpp: In member function 'bool llvm::legacy::PassManagerImpl::run(llvm::Module&)':
+external/llvm-project/llvm/lib/IR/LegacyPassManager.cpp:1489:12: note: 'InstrCount' was declared here
+ 1489 |   unsigned InstrCount;
+      |            ^~~~~~~~~~
+external/llvm-project/llvm/lib/IR/LegacyPassManager.cpp: In member function 'bool llvm::FPPassManager::runOnFunction(llvm::Function&)':
+external/llvm-project/llvm/lib/IR/LegacyPassManager.cpp:1416:38: warning: 'InstrCount' may be used uninitialized [-Wmaybe-uninitialized]
+ 1416 |           emitInstrCountChangedRemark(FP, M, Delta, InstrCount,
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1417 |                                       FunctionToInstrCount, &F);
+      |                                       ~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/IR/LegacyPassManager.cpp:1365:12: note: 'InstrCount' was declared here
+ 1365 |   unsigned InstrCount, FunctionSize = 0;
+      |            ^~~~~~~~~~
+[32mINFO: [0mFrom Compiling llvm/lib/IR/Attributes.cpp [for tool]:
+external/llvm-project/llvm/lib/IR/Attributes.cpp: In function 'void adjustCallerStackProbeSize(llvm::Function&, const llvm::Function&)':
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2675:7: warning: 'CallerStackProbeSize' may be used uninitialized [-Wmaybe-uninitialized]
+ 2675 |       if (CallerStackProbeSize > CalleeStackProbeSize) {
+      |       ^~
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2671:16: note: 'CallerStackProbeSize' was declared here
+ 2671 |       uint64_t CallerStackProbeSize, CalleeStackProbeSize;
+      |                ^~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2675:7: warning: 'CalleeStackProbeSize' may be used uninitialized [-Wmaybe-uninitialized]
+ 2675 |       if (CallerStackProbeSize > CalleeStackProbeSize) {
+      |       ^~
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2671:38: note: 'CalleeStackProbeSize' was declared here
+ 2671 |       uint64_t CallerStackProbeSize, CalleeStackProbeSize;
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/IR/Attributes.cpp: In function 'void adjustMinLegalVectorWidth(llvm::Function&, const llvm::Function&)':
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2702:7: warning: 'CallerVectorWidth' may be used uninitialized [-Wmaybe-uninitialized]
+ 2702 |       if (CallerVectorWidth < CalleeVectorWidth)
+      |       ^~
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2699:16: note: 'CallerVectorWidth' was declared here
+ 2699 |       uint64_t CallerVectorWidth, CalleeVectorWidth;
+      |                ^~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2702:7: warning: 'CalleeVectorWidth' may be used uninitialized [-Wmaybe-uninitialized]
+ 2702 |       if (CallerVectorWidth < CalleeVectorWidth)
+      |       ^~
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2699:35: note: 'CalleeVectorWidth' was declared here
+ 2699 |       uint64_t CallerVectorWidth, CalleeVectorWidth;
+      |                                   ^~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/IR/Attributes.cpp: In function 'void llvm::AttributeFuncs::updateMinLegalVectorWidthAttr(llvm::Function&, uint64_t)':
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2799:5: warning: 'OldWidth' may be used uninitialized [-Wmaybe-uninitialized]
+ 2799 |     if (Width > OldWidth)
+      |     ^~
+external/llvm-project/llvm/lib/IR/Attributes.cpp:2797:14: note: 'OldWidth' was declared here
+ 2797 |     uint64_t OldWidth;
+      |              ^~~~~~~~
+[32m[3,726 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 30s processwrapper-sandbox ... (193 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_instruction.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_instruction.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling llvm/lib/IR/Dominators.cpp [for tool]:
+In file included from external/llvm-project/llvm/include/llvm/IR/BasicBlock.h:17,
+                 from external/llvm-project/llvm/include/llvm/IR/Dominators.h:26,
+                 from external/llvm-project/llvm/lib/IR/Dominators.cpp:16:
+In member function 'unsigned int llvm::SmallDenseMap<KeyT, ValueT, InlineBuckets, KeyInfoT, BucketT>::getNumBuckets() const [with KeyT = std::pair<llvm::BasicBlock*, llvm::BasicBlock*>; ValueT = int; unsigned int InlineBuckets = 4; KeyInfoT = llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>; BucketT = llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int>]',
+    inlined from 'unsigned int llvm::DenseMapBase<DerivedT, KeyT, ValueT, KeyInfoT, BucketT>::getNumBuckets() const [with DerivedT = llvm::SmallDenseMap<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int, 4, llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>, llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int> >; KeyT = std::pair<llvm::BasicBlock*, llvm::BasicBlock*>; ValueT = int; KeyInfoT = llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>; BucketT = llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int>]' at external/llvm-project/llvm/include/llvm/ADT/DenseMap.h:551:66,
+    inlined from 'void llvm::DenseMapBase<DerivedT, KeyT, ValueT, KeyInfoT, BucketT>::reserve(size_type) [with DerivedT = llvm::SmallDenseMap<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int, 4, llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>, llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int> >; KeyT = std::pair<llvm::BasicBlock*, llvm::BasicBlock*>; ValueT = int; KeyInfoT = llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>; BucketT = llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int>]' at external/llvm-project/llvm/include/llvm/ADT/DenseMap.h:117:35,
+    inlined from 'void llvm::cfg::LegalizeUpdates(llvm::ArrayRef<Update<NodePtr> >, llvm::SmallVectorImpl<Update<NodePtr> >&, bool, bool) [with NodePtr = llvm::BasicBlock*]' at external/llvm-project/llvm/include/llvm/Support/CFGUpdate.h:72:21:
+external/llvm-project/llvm/include/llvm/ADT/DenseMap.h:1078:18: warning: '*(const llvm::SmallDenseMap<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int, 4, llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>, llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int> >::LargeRep*)((char*)&Operations + offsetof(llvm::SmallDenseMap<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int, 4, llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>, llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int> >,llvm::SmallDenseMap<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int, 4, llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>, llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int> >::storage.llvm::AlignedCharArrayUnion<llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int>[4], llvm::SmallDenseMap<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int, 4, llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>, llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int> >::LargeRep>::buffer[0])).llvm::SmallDenseMap<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int, 4, llvm::DenseMapInfo<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, void>, llvm::detail::DenseMapPair<std::pair<llvm::BasicBlock*, llvm::BasicBlock*>, int> >::LargeRep::NumBuckets' may be used uninitialized [-Wmaybe-uninitialized]
+ 1078 |     return Small ? InlineBuckets : getLargeRep()->NumBuckets;
+      |            ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from external/llvm-project/llvm/include/llvm/Support/CFGDiff.h:20,
+                 from external/llvm-project/llvm/include/llvm/IR/Dominators.h:31:
+external/llvm-project/llvm/include/llvm/Support/CFGUpdate.h: In function 'void llvm::cfg::LegalizeUpdates(llvm::ArrayRef<Update<NodePtr> >, llvm::SmallVectorImpl<Update<NodePtr> >&, bool, bool) [with NodePtr = llvm::BasicBlock*]':
+external/llvm-project/llvm/include/llvm/Support/CFGUpdate.h:71:54: note: 'Operations' declared here
+   71 |   SmallDenseMap<std::pair<NodePtr, NodePtr>, int, 4> Operations;
+      |                                                      ^~~~~~~~~~
+[32m[3,747 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 32s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling llvm/lib/IR/Instructions.cpp [for tool]:
+external/llvm-project/llvm/lib/IR/Instructions.cpp: In static member function 'static bool llvm::ShuffleVectorInst::isInterleaveMask(llvm::ArrayRef<int>, unsigned int, unsigned int, llvm::SmallVectorImpl<unsigned int>&)':
+external/llvm-project/llvm/lib/IR/Instructions.cpp:2425:34: warning: 'SavedLaneValue' may be used uninitialized [-Wmaybe-uninitialized]
+ 2425 |       StartMask = SavedLaneValue - (LaneLen - 1 - SavedNoUndefs);
+      |                   ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/IR/Instructions.cpp:2378:14: note: 'SavedLaneValue' was declared here
+ 2378 |     unsigned SavedLaneValue;
+      |              ^~~~~~~~~~~~~~
+[32m[3,797 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 33s processwrapper-sandbox ... (193 actions, 190 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Object/COFFObjectFile.cpp:
+external/llvm-project/llvm/lib/Object/COFFObjectFile.cpp: In member function 'uint64_t llvm::object::Arm64XRelocRef::getValue() const':
+external/llvm-project/llvm/lib/Object/COFFObjectFile.cpp:2124:11: warning: 'void* memcpy(void*, const void*, size_t)' copying an object of type 'using llvm::support::ulittle64_t = struct llvm::support::detail::packed_endian_specific_integral<long unsigned int, llvm::endianness::little, 1>' {aka 'struct llvm::support::detail::packed_endian_specific_integral<long unsigned int, llvm::endianness::little, 1>'} with 'private' member 'llvm::support::detail::packed_endian_specific_integral<long unsigned int, llvm::endianness::little, 1>::Value' from an array of 'const struct llvm::support::detail::packed_endian_specific_integral<short unsigned int, llvm::endianness::little, 1>'; use assignment or copy-initialization instead [-Wclass-memaccess]
+ 2124 |     memcpy(&Value, Ptr, getSize());
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from external/llvm-project/llvm/include/llvm/Object/CVDebugRecord.h:12,
+                 from external/llvm-project/llvm/include/llvm/Object/COFF.h:19,
+                 from external/llvm-project/llvm/lib/Object/COFFObjectFile.cpp:18:
+external/llvm-project/llvm/include/llvm/Support/Endian.h:220:8: note: 'using llvm::support::ulittle64_t = struct llvm::support::detail::packed_endian_specific_integral<long unsigned int, llvm::endianness::little, 1>' {aka 'struct llvm::support::detail::packed_endian_specific_integral<long unsigned int, llvm::endianness::little, 1>'} declared here
+  220 | struct packed_endian_specific_integral {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling mlir/lib/IR/Dominance.cpp [for tool]:
+In file included from external/llvm-project/mlir/include/mlir/Support/CyclicReplacerCache.h:18,
+                 from external/llvm-project/mlir/include/mlir/IR/AttrTypeSubElements.h:19,
+                 from external/llvm-project/mlir/include/mlir/IR/StorageUniquerSupport.h:16,
+                 from external/llvm-project/mlir/include/mlir/IR/TypeSupport.h:17,
+                 from external/llvm-project/mlir/include/mlir/IR/Types.h:12,
+                 from external/llvm-project/mlir/include/mlir/IR/Value.h:16,
+                 from external/llvm-project/mlir/include/mlir/IR/BlockSupport.h:16,
+                 from external/llvm-project/mlir/include/mlir/IR/Block.h:16,
+                 from external/llvm-project/mlir/include/mlir/IR/Region.h:16,
+                 from external/llvm-project/mlir/include/mlir/IR/RegionGraphTraits.h:18,
+                 from external/llvm-project/mlir/include/mlir/IR/Dominance.h:22,
+                 from external/llvm-project/mlir/lib/IR/Dominance.cpp:14:
+In member function 'unsigned int llvm::SmallDenseMap<KeyT, ValueT, InlineBuckets, KeyInfoT, BucketT>::getNumBuckets() const [with KeyT = std::pair<mlir::Block*, mlir::Block*>; ValueT = int; unsigned int InlineBuckets = 4; KeyInfoT = llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>; BucketT = llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int>]',
+    inlined from 'unsigned int llvm::DenseMapBase<DerivedT, KeyT, ValueT, KeyInfoT, BucketT>::getNumBuckets() const [with DerivedT = llvm::SmallDenseMap<std::pair<mlir::Block*, mlir::Block*>, int, 4, llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>, llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int> >; KeyT = std::pair<mlir::Block*, mlir::Block*>; ValueT = int; KeyInfoT = llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>; BucketT = llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int>]' at external/llvm-project/llvm/include/llvm/ADT/DenseMap.h:551:66,
+    inlined from 'void llvm::DenseMapBase<DerivedT, KeyT, ValueT, KeyInfoT, BucketT>::reserve(size_type) [with DerivedT = llvm::SmallDenseMap<std::pair<mlir::Block*, mlir::Block*>, int, 4, llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>, llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int> >; KeyT = std::pair<mlir::Block*, mlir::Block*>; ValueT = int; KeyInfoT = llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>; BucketT = llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int>]' at external/llvm-project/llvm/include/llvm/ADT/DenseMap.h:117:35,
+    inlined from 'void llvm::cfg::LegalizeUpdates(llvm::ArrayRef<Update<NodePtr> >, llvm::SmallVectorImpl<Update<NodePtr> >&, bool, bool) [with NodePtr = mlir::Block*]' at external/llvm-project/llvm/include/llvm/Support/CFGUpdate.h:72:21:
+external/llvm-project/llvm/include/llvm/ADT/DenseMap.h:1078:18: warning: '*(const llvm::SmallDenseMap<std::pair<mlir::Block*, mlir::Block*>, int, 4, llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>, llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int> >::LargeRep*)((char*)&Operations + offsetof(llvm::SmallDenseMap<std::pair<mlir::Block*, mlir::Block*>, int, 4, llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>, llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int> >,llvm::SmallDenseMap<std::pair<mlir::Block*, mlir::Block*>, int, 4, llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>, llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int> >::storage.llvm::AlignedCharArrayUnion<llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int>[4], llvm::SmallDenseMap<std::pair<mlir::Block*, mlir::Block*>, int, 4, llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>, llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int> >::LargeRep>::buffer[0])).llvm::SmallDenseMap<std::pair<mlir::Block*, mlir::Block*>, int, 4, llvm::DenseMapInfo<std::pair<mlir::Block*, mlir::Block*>, void>, llvm::detail::DenseMapPair<std::pair<mlir::Block*, mlir::Block*>, int> >::LargeRep::NumBuckets' may be used uninitialized [-Wmaybe-uninitialized]
+ 1078 |     return Small ? InlineBuckets : getLargeRep()->NumBuckets;
+      |            ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from external/llvm-project/llvm/include/llvm/Support/CFGDiff.h:20,
+                 from external/llvm-project/llvm/include/llvm/Support/GenericDomTree.h:33,
+                 from external/llvm-project/mlir/include/mlir/IR/Dominance.h:23:
+external/llvm-project/llvm/include/llvm/Support/CFGUpdate.h: In function 'void llvm::cfg::LegalizeUpdates(llvm::ArrayRef<Update<NodePtr> >, llvm::SmallVectorImpl<Update<NodePtr> >&, bool, bool) [with NodePtr = mlir::Block*]':
+external/llvm-project/llvm/include/llvm/Support/CFGUpdate.h:71:54: note: 'Operations' declared here
+   71 |   SmallDenseMap<std::pair<NodePtr, NodePtr>, int, 4> Operations;
+      |                                                      ^~~~~~~~~~
+[32mINFO: [0mFrom Compiling llvm/lib/IR/Core.cpp [for tool]:
+external/llvm-project/llvm/lib/IR/Core.cpp: In function 'LLVMOpaqueValue* LLVMGetInlineAsm(LLVMTypeRef, const char*, size_t, const char*, size_t, LLVMBool, LLVMBool, LLVMInlineAsmDialect, LLVMBool)':
+external/llvm-project/llvm/lib/IR/Core.cpp:532:29: warning: 'AD' may be used uninitialized [-Wmaybe-uninitialized]
+  532 |   return wrap(InlineAsm::get(unwrap<FunctionType>(Ty),
+      |               ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+  533 |                              StringRef(AsmString, AsmStringSize),
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  534 |                              StringRef(Constraints, ConstraintsSize),
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  535 |                              HasSideEffects, IsAlignStack, AD, CanThrow));
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/llvm-project/llvm/lib/IR/Core.cpp:523:25: note: 'AD' was declared here
+  523 |   InlineAsm::AsmDialect AD;
+      |                         ^~
+[32m[3,851 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 34s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[3,878 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 35s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[3,913 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 36s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[3,917 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 37s processwrapper-sandbox ... (192 actions, 190 running)
+[32m[3,961 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 38s processwrapper-sandbox ... (193 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/hlo/ir/hlo_module.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_computation.h:46,
+                 from external/xla/xla/hlo/ir/dynamic_parameter_binding.h:28,
+                 from external/xla/xla/hlo/ir/hlo_module.h:43,
+                 from external/xla/xla/hlo/ir/hlo_module.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[4,003 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 39s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[4,029 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 40s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,063 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 41s processwrapper-sandbox ... (192 actions, 190 running)
+[32m[4,071 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 42s processwrapper-sandbox ... (192 actions, 190 running)
+[32m[4,112 / 6,643][0m Compiling xla/hlo/parser/hlo_parser.cc; 43s processwrapper-sandbox ... (193 actions, 190 running)
+[32mINFO: [0mFrom Compiling xla/hlo/parser/hlo_parser.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_original_value.h:30,
+                 from external/xla/xla/hlo/ir/hlo_instruction.h:58,
+                 from external/xla/xla/hlo/ir/hlo_computation.h:46,
+                 from external/xla/xla/hlo/parser/hlo_parser.h:25,
+                 from external/xla/xla/hlo/parser/hlo_parser.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32mINFO: [0mFrom Compiling llvm/lib/IR/Verifier.cpp [for tool]:
+external/llvm-project/llvm/lib/IR/Verifier.cpp: In member function 'void {anonymous}::Verifier::visitDIFile(const llvm::DIFile&)':
+external/llvm-project/llvm/lib/IR/Verifier.cpp:686:5: warning: 'Size' may be used uninitialized [-Wmaybe-uninitialized]
+  686 |     if (!(C)) {                                                                \
+      |     ^~
+external/llvm-project/llvm/lib/IR/Verifier.cpp:1551:5: note: in expansion of macro 'CheckDI'
+ 1551 |     CheckDI(Checksum->Value.size() == Size, "invalid checksum length", &N);
+      |     ^~~~~~~
+external/llvm-project/llvm/lib/IR/Verifier.cpp:1539:12: note: 'Size' was declared here
+ 1539 |     size_t Size;
+      |            ^~~~
+[32m[4,141 / 6,643][0m Compiling mlir/lib/IR/BuiltinAttributes.cpp [for tool]; 24s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,170 / 6,643][0m Compiling llvm/lib/AsmParser/LLParser.cpp; 21s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,205 / 6,643][0m Compiling llvm/lib/AsmParser/LLParser.cpp; 22s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,228 / 6,643][0m Compiling llvm/lib/AsmParser/LLParser.cpp; 23s processwrapper-sandbox ... (192 actions, 189 running)
+[32m[4,261 / 6,643][0m Compiling llvm/lib/AsmParser/LLParser.cpp; 24s processwrapper-sandbox ... (190 actions, 189 running)
+[32m[4,273 / 6,643][0m Compiling llvm/lib/Bitcode/Reader/BitcodeReader.cpp; 25s processwrapper-sandbox ... (192 actions, 190 running)
+[32m[4,291 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 23s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,311 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 25s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,325 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 26s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,347 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 27s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,371 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 28s processwrapper-sandbox ... (192 actions, 189 running)
+[32m[4,389 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 29s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,405 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 30s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Transforms/InstCombine/InstCombineAndOrXor.cpp:
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineAndOrXor.cpp: In function 'llvm::Instruction* foldMaskedAddXorPattern(llvm::BinaryOperator&, llvm::InstCombiner::BuilderTy&)':
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineAndOrXor.cpp:5285:29: warning: 'Mask' may be used uninitialized [-Wmaybe-uninitialized]
+ 5285 |                   m_Deferred(Mask)))) {
+      |                   ~~~~~~~~~~^~~~~~
+In file included from external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineInternal.h:25,
+                 from external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineAndOrXor.cpp:13:
+external/llvm-project/llvm/include/llvm/IR/PatternMatch.h:1056:30: note: by argument 1 of type 'llvm::Value* const&' to 'llvm::PatternMatch::deferredval_ty<llvm::Value> llvm::PatternMatch::m_Deferred(llvm::Value* const&)' declared here
+ 1056 | inline deferredval_ty<Value> m_Deferred(Value *const &V) { return V; }
+      |                              ^~~~~~~~~~
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineAndOrXor.cpp:5277:14: note: 'Mask' declared here
+ 5277 |   Value *X, *Mask;
+      |              ^~~~
+[32m[4,417 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 31s processwrapper-sandbox ... (192 actions, 190 running)
+[32m[4,432 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 32s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Transforms/InstCombine/InstCombineAddSub.cpp:
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineAddSub.cpp: In function 'llvm::Instruction* factorizeLerp(llvm::BinaryOperator&, llvm::InstCombiner::BuilderTy&)':
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineAddSub.cpp:1937:67: warning: 'Z' may be used uninitialized [-Wmaybe-uninitialized]
+ 1937 |                           m_OneUse(m_c_FMul(m_Value(X), m_Deferred(Z))))))
+      |                                                         ~~~~~~~~~~^~~
+In file included from external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineInternal.h:25,
+                 from external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineAddSub.cpp:13:
+external/llvm-project/llvm/include/llvm/IR/PatternMatch.h:1056:30: note: by argument 1 of type 'llvm::Value* const&' to 'llvm::PatternMatch::deferredval_ty<llvm::Value> llvm::PatternMatch::m_Deferred(llvm::Value* const&)' declared here
+ 1056 | inline deferredval_ty<Value> m_Deferred(Value *const &V) { return V; }
+      |                              ^~~~~~~~~~
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineAddSub.cpp:1933:18: note: 'Z' declared here
+ 1933 |   Value *X, *Y, *Z;
+      |                  ^
+[32m[4,461 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 33s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,481 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 34s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,497 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 35s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,514 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 36s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/hlo/translate/mhlo_to_hlo/module_attributes_exporter.cc:
+In file included from external/xla/xla/shape_layout.h:22,
+                 from external/xla/xla/service/computation_layout.h:25,
+                 from external/xla/xla/service/hlo_module_config.h:33,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/module_attributes_exporter.h:23,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/module_attributes_exporter.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[4,531 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 37s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[4,534 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 38s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,552 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 39s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,572 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 40s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling llvm/lib/Transforms/InstCombine/InstCombineSelect.cpp:
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineSelect.cpp: In function 'llvm::Instruction* foldSelectOfSymmetricSelect(llvm::SelectInst&, llvm::InstCombiner::BuilderTy&)':
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineSelect.cpp:3448:48: warning: 'InnerTrueVal' may be used uninitialized [-Wmaybe-uninitialized]
+ 3448 |                                      m_Deferred(InnerTrueVal))))))
+      |                                      ~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineInternal.h:25,
+                 from external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineSelect.cpp:13:
+external/llvm-project/llvm/include/llvm/IR/PatternMatch.h:1056:30: note: by argument 1 of type 'llvm::Value* const&' to 'llvm::PatternMatch::deferredval_ty<llvm::Value> llvm::PatternMatch::m_Deferred(llvm::Value* const&)' declared here
+ 1056 | inline deferredval_ty<Value> m_Deferred(Value *const &V) { return V; }
+      |                              ^~~~~~~~~~
+external/llvm-project/llvm/lib/Transforms/InstCombine/InstCombineSelect.cpp:3440:34: note: 'InnerTrueVal' declared here
+ 3440 |   Value *OuterCond, *InnerCond, *InnerTrueVal, *InnerFalseVal;
+      |                                  ^~~~~~~~~~~~
+[32m[4,595 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 42s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[4,618 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 43s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,632 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 44s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,645 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 45s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,663 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 46s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,679 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 47s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,695 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 48s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,712 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 49s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[4,732 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 50s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,743 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 51s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,759 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 52s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,771 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 53s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,787 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 54s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,800 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 55s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,820 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 56s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,838 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 57s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,852 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 59s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,870 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 60s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,892 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 61s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,906 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 62s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,913 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 63s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[4,922 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 64s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[4,942 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 65s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[4,959 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 66s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[4,975 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 67s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[4,985 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 68s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,000 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 69s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[5,006 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 70s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[5,022 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 71s processwrapper-sandbox ... (192 actions, 190 running)
+[32m[5,039 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 73s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[5,059 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 74s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,074 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 75s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[5,084 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 76s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,093 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 77s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,101 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 78s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,110 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 79s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,124 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 80s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,139 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 81s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,151 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 82s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[5,171 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 83s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[5,178 / 6,643][0m Compiling lib/Dialect/CudaTile/IR/CudaTile.cpp; 84s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,192 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 59s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,197 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 60s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,204 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 61s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,215 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 62s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[5,226 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 63s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[5,239 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 64s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,248 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 65s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,263 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 66s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,265 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 67s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[5,278 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 69s processwrapper-sandbox ... (191 actions, 190 running)
+[32m[5,287 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 70s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,293 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 71s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,303 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 72s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,315 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 73s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,320 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 74s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,329 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 75s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,345 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 76s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,348 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 77s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,349 / 6,643][0m Compiling llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp; 78s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,359 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 78s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,370 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 79s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,374 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 80s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,376 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 81s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,380 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 83s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,389 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 84s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,394 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 85s processwrapper-sandbox ... (193 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/hlo/translate/mhlo_to_hlo/location_exporter.cc:
+In file included from external/xla/xla/hlo/translate/hlo_to_mhlo/hlo_utils.h:40,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/location_exporter.cc:29:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[5,400 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 86s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/hlo/translate/hlo_to_mhlo/hlo_utils.cc:
+In file included from external/xla/xla/hlo/translate/hlo_to_mhlo/hlo_utils.h:40,
+                 from external/xla/xla/hlo/translate/hlo_to_mhlo/hlo_utils.cc:18:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[5,405 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 87s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,410 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 88s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,416 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 89s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,423 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 91s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,433 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 92s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,441 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 93s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,446 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 94s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,449 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 95s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,455 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 96s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,460 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 97s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,470 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 98s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,478 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 100s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,481 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 101s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,490 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 102s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,500 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 103s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,509 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 104s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,514 / 6,643][0m Compiling mlir/lib/Dialect/OpenMP/IR/OpenMPDialect.cpp; 105s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,524 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 102s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,531 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 103s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,538 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 105s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,548 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 106s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,557 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 107s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,566 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 108s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,574 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 109s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,586 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 110s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,594 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 111s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,604 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 112s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,614 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 113s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,619 / 6,643][0m Compiling llvm/lib/Passes/PassBuilder.cpp; 114s processwrapper-sandbox ... (193 actions, 190 running)
+[32m[5,633 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 112s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,639 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 113s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,651 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 114s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,661 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 116s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,666 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 117s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,678 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 118s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,684 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 119s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[5,690 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 120s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[5,704 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 121s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,710 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 122s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,718 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 124s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,727 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 125s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,737 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 126s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,748 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 127s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,760 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 128s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,766 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 129s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,768 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 130s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,776 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 131s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,783 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 132s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,791 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 133s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,802 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 134s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,806 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 135s processwrapper-sandbox ... (192 actions, 190 running)
+[32m[5,821 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 136s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,828 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 137s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,836 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 139s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,842 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 140s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/hlo/translate/mhlo_to_hlo/literal_exporter.cc:
+In file included from external/xla/xla/hlo/translate/mhlo_to_hlo/literal_exporter.h:21,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/literal_exporter.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[5,854 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 141s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,865 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 142s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,871 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 143s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/hlo/translate/mhlo_to_hlo/type_to_shape.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/type_to_shape.h:21,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/type_to_shape.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[5,879 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 144s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,882 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 145s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,893 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 146s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,898 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 147s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[5,909 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 148s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,916 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 150s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,928 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 151s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,934 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 152s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,937 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 153s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,946 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 154s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,956 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 155s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,967 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 157s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[5,976 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 158s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[5,985 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 159s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[5,996 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 160s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,002 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 161s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,017 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 162s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,028 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 163s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,029 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 165s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,039 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 166s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,049 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 167s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,060 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 168s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling llvm/lib/CodeGen/RegisterPressure.cpp:
+external/llvm-project/llvm/lib/CodeGen/RegisterPressure.cpp: In member function 'void llvm::PressureDiffs::init(unsigned int)':
+external/llvm-project/llvm/lib/CodeGen/RegisterPressure.cpp:642:11: warning: 'void* memset(void*, int, size_t)' clearing an object of non-trivial type 'class llvm::PressureDiff'; use assignment or value-initialization instead [-Wclass-memaccess]
+  642 |     memset(PDiffArray, 0, N * sizeof(PressureDiff));
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from external/llvm-project/llvm/lib/CodeGen/RegisterPressure.cpp:14:
+external/llvm-project/llvm/include/llvm/CodeGen/RegisterPressure.h:141:7: note: 'class llvm::PressureDiff' declared here
+  141 | class PressureDiff {
+      |       ^~~~~~~~~~~~
+[32m[6,063 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 169s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,076 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 170s processwrapper-sandbox ... (191 actions, 190 running)
+[32m[6,083 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 171s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,090 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 172s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[6,090 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 173s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,099 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 174s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,103 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 175s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,112 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 177s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,118 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 178s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,122 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 179s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,136 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 180s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,140 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 181s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,156 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 182s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,160 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 183s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,164 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 184s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,175 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 185s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,181 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 186s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,188 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 187s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,190 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 188s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,199 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 189s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/round_trip_common/import_sdy_custom_calls.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/round_trip_common/import_sdy_custom_calls.cc:41:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,209 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 190s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,214 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 191s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/utils.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/utils.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,229 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 192s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,235 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 194s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,243 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 195s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,252 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 196s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,255 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 197s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,257 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 199s processwrapper-sandbox ... (193 actions, 191 running)
+[32m[6,263 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 200s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/round_trip_common/import_func_calls.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/round_trip_common/import_func_calls.cc:48:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,275 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 201s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,281 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 202s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,287 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 203s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,288 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 204s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,300 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 206s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,306 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 207s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,313 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 208s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,318 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 209s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/sdy_round_trip/shard_map_export.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/sdy_round_trip/shard_map_export.cc:47:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,322 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 210s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/sdy_round_trip/shard_map_import.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/sdy_round_trip/shard_map_import.cc:52:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,324 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 212s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,331 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 213s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,337 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 214s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,342 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 215s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,346 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 216s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,349 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 217s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,354 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 219s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,359 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 221s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,364 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 222s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,367 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 223s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,368 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 224s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,371 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 225s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/stablehlo_round_trip/stablehlo_export.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/export_shardings.h:28,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/stablehlo_export.cc:25:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,374 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 226s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/sdy_round_trip/pipelines.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/export_shardings.h:28,
+                 from external/xla/xla/service/spmd/shardy/sdy_round_trip/pipelines.cc:35:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,378 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 228s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,381 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 229s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/sdy_round_trip/export_ops.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/sdy_round_trip/export_ops.cc:45:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,382 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 230s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,383 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 231s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,389 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 232s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/stablehlo_round_trip/export_callback_custom_calls.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/export_callback_custom_calls.cc:32:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,392 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 233s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/sdy_round_trip/export_shardy_attrs.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/sdy_round_trip/export_shardy_attrs.cc:47:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,396 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/LLVMDialect.cpp; 235s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/stablehlo_round_trip/export_shardings.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/export_shardings.h:28,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/export_shardings.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,402 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 196s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,404 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 198s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,406 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 199s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/round_trip_common/export_named_computations.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/round_trip_common/export_named_computations.cc:47:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,413 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 200s processwrapper-sandbox ... (193 actions, 192 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/stablehlo_round_trip/export_manual_reduction_collectives.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/utils.h:39,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/export_manual_reduction_collectives.cc:51:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,417 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 202s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,420 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 203s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,425 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 204s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,426 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 206s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,428 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 207s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,436 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 208s processwrapper-sandbox ... (193 actions, 192 running)
+[32m[6,438 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 209s processwrapper-sandbox ... (192 actions, 191 running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/sdy_round_trip/import_shardy_attrs.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/sdy_round_trip/import_shardy_attrs.cc:55:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,448 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 210s processwrapper-sandbox ... (192 actions running)
+[32m[6,450 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 212s processwrapper-sandbox ... (192 actions, 191 running)
+[32m[6,457 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 213s processwrapper-sandbox ... (185 actions running)
+[32m[6,463 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 214s processwrapper-sandbox ... (179 actions running)
+[32m[6,468 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 216s processwrapper-sandbox ... (174 actions running)
+[32m[6,475 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 217s processwrapper-sandbox ... (167 actions running)
+[32m[6,478 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 218s processwrapper-sandbox ... (164 actions running)
+[32mINFO: [0mFrom Compiling xla/service/spmd/shardy/stablehlo_round_trip/stablehlo_import.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/stablehlo_import.h:28,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/stablehlo_import.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,490 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 220s processwrapper-sandbox ... (152 actions running)
+[32m[6,501 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 222s processwrapper-sandbox ... (141 actions running)
+[32m[6,507 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 223s processwrapper-sandbox ... (135 actions running)
+[32m[6,516 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 225s processwrapper-sandbox ... (126 actions running)
+[32mINFO: [0mFrom Compiling xla/hlo/translate/mhlo_to_hlo/attribute_exporter.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_input_output_alias_config.h:32,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/attribute_exporter.h:31,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/attribute_exporter.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,523 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 226s processwrapper-sandbox ... (119 actions running)
+[32m[6,527 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 228s processwrapper-sandbox ... (115 actions running)
+[32m[6,532 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 229s processwrapper-sandbox ... (110 actions running)
+[32m[6,544 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 231s processwrapper-sandbox ... (98 actions running)
+[32m[6,547 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 232s processwrapper-sandbox ... (95 actions running)
+[32m[6,555 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 234s processwrapper-sandbox ... (87 actions running)
+[32m[6,560 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 235s processwrapper-sandbox ... (82 actions running)
+[32m[6,569 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 237s processwrapper-sandbox ... (73 actions running)
+[32m[6,583 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 239s processwrapper-sandbox ... (59 actions running)
+[32mINFO: [0mFrom Compiling xla/hlo/translate/mhlo_to_hlo/mlir_hlo_to_hlo.cc:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/builder/xla_computation.h:26,
+                 from external/xla/xla/hlo/builder/xla_builder.h:46,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/mlir_hlo_to_hlo.h:28,
+                 from external/xla/xla/hlo/translate/mhlo_to_hlo/mlir_hlo_to_hlo.cc:16:
+external/xla/xla/layout.h:464:17: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+external/xla/xla/layout.h:465:17: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~
+[32m[6,590 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 241s processwrapper-sandbox ... (52 actions running)
+[32m[6,594 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 243s processwrapper-sandbox ... (48 actions running)
+[32m[6,595 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 244s processwrapper-sandbox ... (47 actions running)
+[32m[6,603 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 246s processwrapper-sandbox ... (39 actions running)
+[32m[6,608 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 247s processwrapper-sandbox ... (34 actions running)
+[32m[6,616 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 249s processwrapper-sandbox ... (26 actions running)
+[32m[6,618 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 251s processwrapper-sandbox ... (24 actions running)
+[32m[6,622 / 6,643][0m Compiling mlir/lib/Dialect/LLVMIR/IR/ROCDLDialect.cpp; 252s processwrapper-sandbox ... (20 actions running)
+[32m[6,629 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 103s processwrapper-sandbox ... (13 actions running)
+[32m[6,631 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 104s processwrapper-sandbox ... (11 actions running)
+[32m[6,633 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 106s processwrapper-sandbox ... (9 actions running)
+[32m[6,634 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 108s processwrapper-sandbox ... (8 actions running)
+[32m[6,635 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 110s processwrapper-sandbox ... (7 actions running)
+[32m[6,636 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 113s processwrapper-sandbox ... (6 actions running)
+[32m[6,637 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 116s processwrapper-sandbox ... (5 actions running)
+[32m[6,638 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 119s processwrapper-sandbox ... (4 actions running)
+[32m[6,638 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 130s processwrapper-sandbox ... (4 actions running)
+[32mINFO: [0mFrom Compiling src/enzyme_ad/jax/RegistryUtils.cpp:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/export_shardings.h:28,
+                 from src/enzyme_ad/jax/RegistryUtils.cpp:113:
+external/xla/xla/layout.h:464: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      | 
+external/xla/xla/layout.h:465: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      | 
+[32m[6,639 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 151s processwrapper-sandbox ... (3 actions running)
+[32m[6,640 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 153s processwrapper-sandbox ... (2 actions running)
+[32mINFO: [0mFrom Compiling src/enzyme_ad/jax/RegistryUtils.cpp:
+In file included from external/xla/xla/shape.h:37,
+                 from external/xla/xla/hlo/ir/hlo_sharding.h:40,
+                 from external/xla/xla/service/spmd/shardy/stablehlo_round_trip/export_shardings.h:28,
+                 from src/enzyme_ad/jax/RegistryUtils.cpp:113:
+external/xla/xla/layout.h:464: warning: 'xla::Layout::index_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  464 |   PrimitiveType index_primitive_type_ : 8;
+      | 
+external/xla/xla/layout.h:465: warning: 'xla::Layout::pointer_primitive_type_' is too small to hold all values of 'enum xla::PrimitiveType'
+  465 |   PrimitiveType pointer_primitive_type_ : 8;
+      | 
+[32m[6,641 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 154s processwrapper-sandbox
+[32m[6,641 / 6,643][0m Compiling src/enzyme_ad/jax/TransformOps/TransformOps.cpp; 166s processwrapper-sandbox
+[32m[6,642 / 6,643][0m [Prepa] Linking enzymexlamlir-opt
+[32m[6,642 / 6,643][0m Linking enzymexlamlir-opt; 1s processwrapper-sandbox
+[32m[6,642 / 6,643][0m Linking enzymexlamlir-opt; 11s processwrapper-sandbox
+[32mINFO: [0mFound 1 target...
+Target //:enzymexlamlir-opt up-to-date:
+  bazel-bin/enzymexlamlir-opt
+[32mINFO: [0mElapsed time: 482.701s, Critical Path: 293.91s
+[32mINFO: [0m5046 processes: 86 internal, 4960 processwrapper-sandbox.
+[32mINFO: [0mBuild completed successfully, 5046 total actions
+[32mINFO: [0mRunning command line: bazel-bin/enzymexlamlir-opt /mnt/spikerheado1234/Enzyme-JAX/test/lit_tests/diffrules/triton/matmul.mlir '--enzyme-wrap=infn=matmul_kernel outfn= argTys=enzyme_dup,enzyme_dup,enzyme_dup,enzyme_const,enzyme_const,enzyme_const,enzyme_const,enzyme_const,enzyme_const retTys= mode=ForwardMode' --canonicalize
+[0menzymexlamlir-opt: external/enzyme/Enzyme/MLIR/Implementations/CoreDialectsAutoDiffImplementations.cpp:414: llvm::LogicalResult mlir::enzyme::detail::controlFlowForwardHandler(mlir::Operation*, mlir::OpBuilder&, mlir::enzyme::MGradientUtils*, const llvm::SmallDenseSet<unsigned int>&, const llvm::SmallDenseSet<unsigned int>&): Assertion `replacement->getNumResults() == newOpResultTypes.size()' failed.
+PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace and instructions to reproduce the bug.
+Stack dump:
+0.	Program arguments: /mnt/spikerheado1234/.cache/bazel/_bazel_spikerheado1234/ad964ea2af0a14f3447d477d86572a35/execroot/__main__/bazel-out/k8-dbg/bin/enzymexlamlir-opt /mnt/spikerheado1234/Enzyme-JAX/test/lit_tests/diffrules/triton/matmul.mlir "--enzyme-wrap=infn=matmul_kernel outfn= argTys=enzyme_dup,enzyme_dup,enzyme_dup,enzyme_const,enzyme_const,enzyme_const,enzyme_const,enzyme_const,enzyme_const retTys= mode=ForwardMode" --canonicalize
+Stack dump without symbol names (ensure you have llvm-symbolizer in your PATH or set the environment var `LLVM_SYMBOLIZER_PATH` to point to it):
+0  enzymexlamlir-opt 0x000055e92fb98530
+1  enzymexlamlir-opt 0x000055e92fb9895e
+2  enzymexlamlir-opt 0x000055e92fb95b05
+3  enzymexlamlir-opt 0x000055e92fb97f00
+4  libc.so.6         0x000076f07fc45330
+5  libc.so.6         0x000076f07fc9eb2c pthread_kill + 284
+6  libc.so.6         0x000076f07fc4527e gsignal + 30
+7  libc.so.6         0x000076f07fc288ff abort + 223
+8  libc.so.6         0x000076f07fc2881b
+9  libc.so.6         0x000076f07fc3b517
+10 enzymexlamlir-opt 0x000055e922ebd17a
+11 enzymexlamlir-opt 0x000055e922ebca1c
+12 enzymexlamlir-opt 0x000055e923083f55
+13 enzymexlamlir-opt 0x000055e923083974
+14 enzymexlamlir-opt 0x000055e923085055
+15 enzymexlamlir-opt 0x000055e92309efe5
+16 enzymexlamlir-opt 0x000055e9230872c1
+17 enzymexlamlir-opt 0x000055e923100957
+18 enzymexlamlir-opt 0x000055e92abedcc9
+19 enzymexlamlir-opt 0x000055e92abf6f92
+20 enzymexlamlir-opt 0x000055e925c9c882
+21 enzymexlamlir-opt 0x000055e92abfd18d
+22 enzymexlamlir-opt 0x000055e92abee3b8
+23 enzymexlamlir-opt 0x000055e92abeeb73
+24 enzymexlamlir-opt 0x000055e92abf56ea
+25 enzymexlamlir-opt 0x000055e92abf4e57
+26 enzymexlamlir-opt 0x000055e92897f035
+27 enzymexlamlir-opt 0x000055e92897fbe8
+28 enzymexlamlir-opt 0x000055e92898038f
+29 enzymexlamlir-opt 0x000055e92898196f
+30 enzymexlamlir-opt 0x000055e92af9c071
+31 enzymexlamlir-opt 0x000055e92af9b5bc
+32 enzymexlamlir-opt 0x000055e9289806b0
+33 enzymexlamlir-opt 0x000055e928980ac8
+34 enzymexlamlir-opt 0x000055e928980d75
+35 enzymexlamlir-opt 0x000055e91f8ab357
+36 libc.so.6         0x000076f07fc2a1ca
+37 libc.so.6         0x000076f07fc2a28b __libc_start_main + 139
+38 enzymexlamlir-opt 0x000055e91f831605
